@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Générateur de MDP</h2>
+        
+        <div class="result-container">
+            <span id="result">Mot de passe!</span>
+            <button class="btn" id="clipboard">
+                <i class="far fa-copy"></i>
+            </button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Longueur du mot de passe</label>
+                <input type="number" id="length" min="4" max="20" value="12">
+            </div>
+            <div class="setting">
+                <label>Inclure Majuscules</label>
+                <input type="checkbox" id="uppercase" checked>
+            </div>
+            <div class="setting">
+                <label>Inclure Minuscules</label>
+                <input type="checkbox" id="lowercase" checked>
+            </div>
+            <div class="setting">
+                <label>Inclure Chiffres</label>
+                <input type="checkbox" id="numbers" checked>
+            </div>
+            <div class="setting">
+                <label>Inclure Symboles</label>
+                <input type="checkbox" id="symbols">
+            </div>
+        </div>
+
+        <div class="strength-container">
+            <div class="strength-label">
+                <span>Force : </span>
+                <span id="strength-text">Faible</span>
+            </div>
+            <div class="bar-background">
+                <div id="strength-bar"></div>
+            </div>
+        </div>
+
+        <button class="btn btn-large" id="generate">
+            Générer le mot de passe
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
